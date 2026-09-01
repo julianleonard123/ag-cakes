@@ -16,7 +16,7 @@ description: "Welcome to AG Cakes! We create bespoke celebration cakes for all y
     <p>Every cake is made fresh to order with the finest ingredients and attention to detail.</p>
     <p><strong>📍 Serving Ballinasloe and surrounding areas</strong><br>
     <strong>🛍️ Pickup only</strong></p>
-    <p>See our <a href="/contact/">contact info</a> for enquiries.</p>
+    <p>See our <a href="/pricing/">pricing & options</a> or <a href="/contact/">contact info</a> for enquiries.</p>
   </div>
 </div>
 
@@ -25,5 +25,6 @@ description: "Welcome to AG Cakes! We create bespoke celebration cakes for all y
   <img src="img/cake2.jpg" alt="Cake" style="width: 100%; height: auto; border-radius: 8px;">
   <img src="img/cake4.jpg" alt="Cake" style="width: 100%; height: auto; border-radius: 8px;">
   <img src="img/cake5.jpg" alt="Cake" style="width: 100%; height: auto; border-radius: 8px;">
+  <img src="img/cake6.jpg" alt="Cake" style="width: 100%; height: auto; border-radius: 8px;">
 </div>
 {{< /rawhtml >}}
