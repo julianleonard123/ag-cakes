@@ -1,73 +1,61 @@
 ---
-title: "Pricing & Options"
-description: "Flavour options, sizing and pricing for AG Cakes."
+title: "Pricing and options"
+description: "Cake sizes, flavours and starting prices for AG Cakes in Ballinasloe. Cakes from €46, cupcake boxes from €27, 20% deposit to book."
 heroStyle: "basic"
 layoutBackgroundHeaderSpace: false
 showTableOfContents: false
 showRelatedContent: false
+showBreadcrumbs: false
 ---
-
 {{< rawhtml >}}
-<div style="max-width: 700px; margin: 0 auto; text-align: center;">
+<div class="ag">
+  <p class="ag-lede">Starting prices for a plain buttercream finish. Once we've agreed size, flavour and design, you'll get a firm quote that includes any extras.</p>
 
-  <h2>Flavour Options</h2>
-  <p style="line-height: 1.8;">
-    Vanilla sponge, vanilla buttercream <em>(raspberry/strawberry conserve can be added)</em><br>
-    Chocolate sponge, chocolate buttercream<br>
-    Red velvet sponge, vanilla buttercream
-  </p>
+  <div class="ag-two">
+    <div>
+      <div class="ag-panel">
+        <h2>Cakes</h2>
+        <table>
+          <thead><tr><th>Size</th><th>Feeds</th><th class="num">From</th></tr></thead>
+          <tbody>
+            <tr><td>6.5 inch</td><td>20–25</td><td class="num">€46</td></tr>
+            <tr><td>8.5 inch</td><td>30–35</td><td class="num">€62</td></tr>
+          </tbody>
+        </table>
+      </div>
 
-  <h2>Sizing & Pricing</h2>
-  <table style="margin: 0 auto; border-collapse: collapse;">
-    <thead>
-      <tr>
-        <th style="padding: 0.5rem 1.5rem;">Size</th>
-        <th style="padding: 0.5rem 1.5rem;">Feeds</th>
-        <th style="padding: 0.5rem 1.5rem;">Starting Price</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td style="padding: 0.5rem 1.5rem;">6.5"</td>
-        <td style="padding: 0.5rem 1.5rem;">20-25</td>
-        <td style="padding: 0.5rem 1.5rem;">€46</td>
-      </tr>
-      <tr>
-        <td style="padding: 0.5rem 1.5rem;">8.5"</td>
-        <td style="padding: 0.5rem 1.5rem;">30-35</td>
-        <td style="padding: 0.5rem 1.5rem;">€62</td>
-      </tr>
-    </tbody>
-  </table>
+      <div class="ag-panel">
+        <h2>Cupcakes</h2>
+        <table>
+          <tbody>
+            <tr><td>Box of 12</td><td class="num">€27</td></tr>
+            <tr><td>Box of 24</td><td class="num">€52</td></tr>
+          </tbody>
+        </table>
+      </div>
 
-  <h2>Cupcake Pricing</h2>
-  <table style="margin: 0 auto; border-collapse: collapse;">
-    <thead>
-      <tr>
-        <th style="padding: 0.5rem 1.5rem;">Box</th>
-        <th style="padding: 0.5rem 1.5rem;">Starting Price</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td style="padding: 0.5rem 1.5rem;">Box of 12</td>
-        <td style="padding: 0.5rem 1.5rem;">€27</td>
-      </tr>
-      <tr>
-        <td style="padding: 0.5rem 1.5rem;">Box of 24</td>
-        <td style="padding: 0.5rem 1.5rem;">€52</td>
-      </tr>
-    </tbody>
-  </table>
+      <div class="ag-panel ag-panel--soft">
+        <h2>Extras</h2>
+        <p>Fondant work, acrylic toppers, fresh flowers and hand-piped detail are quoted on top of the starting price, based on the design we agree.</p>
+      </div>
+    </div>
 
-  <p>Once size, flavour & design have been agreed upon, a quote will be given based on any additional extras required (e.g. fondant work, acrylic toppers, flowers, etc.).</p>
+    <div>
+      <div class="ag-panel" style="padding:26px">
+        <h2 style="border:none;padding:0 0 16px">Flavours</h2>
+        <div class="ag-flavour"><h3>Vanilla</h3><p>Vanilla sponge, vanilla buttercream. Raspberry or strawberry conserve can be added.</p></div>
+        <div class="ag-flavour"><h3>Chocolate</h3><p>Chocolate sponge, chocolate buttercream.</p></div>
+        <div class="ag-flavour"><h3>Red velvet</h3><p>Red velvet sponge, vanilla buttercream.</p></div>
+      </div>
 
-  <h2>Booking & Deposit</h2>
-  <p>To secure your booking, a <strong>20% deposit</strong> is required, payable via Revolut.</p>
-  <p>
-    📞: 0858412417 <a href="https://wa.me/353858412417" target="_blank" style="text-decoration: none; margin-left: 10px;">💬</a><br>
-    💳: Revolut handle <strong>@aoifesgco</strong>
-  </p>
-
+      <div class="ag-panel ag-panel--dark">
+        <h2>Booking and deposit</h2>
+        <p style="margin-bottom:18px">A 20% deposit secures your date, payable by Revolut. The balance is due on collection.</p>
+        <p class="ag-mono">Revolut @aoifesgco</p>
+        <p class="ag-mono" style="margin-bottom:20px">085 841 2417</p>
+        <a class="ag-btn ag-btn--light" href="https://wa.me/353858412417">Check my date</a>
+      </div>
+    </div>
+  </div>
 </div>
 {{< /rawhtml >}}

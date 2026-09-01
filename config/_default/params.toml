@@ -24,9 +24,8 @@ disableImageOptimizationMD = false
 disableTextInHeader = false
 # backgroundImageWidth = 1200
 
-defaultBackgroundImage = "img/floral-bg.png"
 defaultFeaturedImage = "img/floral-bg.png"
-defaultSocialImage = "img/ag-cakes-icon.jpg"
+defaultSocialImage = "img/cake3.jpg"
 hotlinkFeatureImage = false
 # imagePosition = "50% 50%"
 
@@ -52,7 +51,7 @@ logo = "img/ag-cakes-icon.png"
   showScrollToTop = true
 
 [homepage]
-  layout = "background" # valid options: page, profile, hero, card, background, custom
+  layout = "page" # valid options: page, profile, hero, card, background, custom
   # homepageImage = "img/floral-bg.png" # used in: hero, and card
   showRecent = false
   showRecentItems = 12
