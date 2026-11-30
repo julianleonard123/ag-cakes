@@ -1,6 +1,6 @@
 ---
 title: "Celebration cakes in Ballinasloe"
-description: "Bespoke birthday, christening and celebration cakes made fresh to order in Ballinasloe, Co. Galway. Cakes from €46, cupcake boxes from €27."
+description: "Bespoke birthday, christening and celebration cakes made fresh to order in Ballinasloe, Co. Galway. Cakes from €55, cupcake boxes from €27."
 layout: "page"
 showHero: false
 showBreadcrumbs: false
@@ -29,7 +29,7 @@ showTableOfContents: false
 
   <section class="ag-strip">
     <div style="display:flex;gap:14px"><svg class="ag-ico" viewBox="0 0 24 24"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v2"/><path d="M12 8v2"/><path d="M17 8v2"/></svg><div><h3>Made fresh to order</h3><p>Nothing sits in a freezer. Every cake is baked for your date.</p></div></div>
-    <div style="display:flex;gap:14px"><svg class="ag-ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg><div><h3>Three tried-and-tested flavours</h3><p>Vanilla, chocolate and red velvet, all with buttercream.</p></div></div>
+    <div style="display:flex;gap:14px"><svg class="ag-ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg><div><h3>Four tried-and-tested flavours</h3><p>Vanilla, chocolate, red velvet and lemon, all with buttercream.</p></div></div>
     <div style="display:flex;gap:14px"><svg class="ag-ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><div><h3>Collection in Ballinasloe</h3><p>Pickup only, at a time we agree when you book.</p></div></div>
   </section>
 
