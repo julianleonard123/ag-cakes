@@ -1,6 +1,6 @@
 ---
 title: "Pricing and options"
-description: "Cake sizes, flavours and starting prices for AG Cakes in Ballinasloe. Cakes from €46, cupcake boxes from €27, 20% deposit to book."
+description: "Cake sizes, flavours and starting prices for AG Cakes in Ballinasloe. Cakes from €55, cupcake boxes from €27, 20% deposit to book."
 heroStyle: "basic"
 layoutBackgroundHeaderSpace: false
 showTableOfContents: false
@@ -18,8 +18,10 @@ showBreadcrumbs: false
         <table>
           <thead><tr><th>Size</th><th>Feeds</th><th class="num">From</th></tr></thead>
           <tbody>
-            <tr><td>6.5 inch</td><td>20–25</td><td class="num">€46</td></tr>
-            <tr><td>8.5 inch</td><td>30–35</td><td class="num">€62</td></tr>
+            <tr><td>6 inch</td><td>20–25</td><td class="num">€55</td></tr>
+            <tr><td>8 inch</td><td>30–35</td><td class="num">€70</td></tr>
+            <tr><td>10 inch</td><td>40–50</td><td class="num">€120</td></tr>
+            <tr><td>Sheet cake</td><td>20–30</td><td class="num">€70</td></tr>
           </tbody>
         </table>
       </div>
@@ -46,6 +48,7 @@ showBreadcrumbs: false
         <div class="ag-flavour"><h3>Vanilla</h3><p>Vanilla sponge, vanilla buttercream. Raspberry or strawberry conserve can be added.</p></div>
         <div class="ag-flavour"><h3>Chocolate</h3><p>Chocolate sponge, chocolate buttercream.</p></div>
         <div class="ag-flavour"><h3>Red velvet</h3><p>Red velvet sponge, vanilla buttercream.</p></div>
+        <div class="ag-flavour"><h3>Lemon</h3><p>Lemon sponge, lemon buttercream.</p></div>
       </div>
 
       <div class="ag-panel ag-panel--dark">
